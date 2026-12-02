@@ -1,0 +1,26 @@
+# Iteration log — variant B: DOOM / LAST WILL, deadpan
+# Concept: the plant calmly dictates its final arrangements — will,
+# funeral, who gets its pot — with absurd precision, as if death is
+# already scheduled. One line, one voice, first-person plant.
+# Gate: 1-140 chars, UTF-8. Aim 120-140 (full byte budget).
+
+## v5 — 134 chars
+I wrote my will. The pot goes to the cactus — it never asked for anything. Water me, or don't; just tell the fern I died with dignity.
+Why changed next: will premise works, but "Water me, or don't" softens the doom
+and the ending is sentimental, not a turn. No funeral, no dated neglect.
+
+## v6 — 134 chars
+My will: the pot goes to the cactus. It never asked for anything. Funeral Thursday, noon. Water the guests, not me — I stopped asking.
+Why changed next: funeral adds doom + absurd precision, but "I stopped asking"
+is vague — the neglect itself is never stated outright, so criterion 1 is weak.
+
+## v7 — 139 chars
+My will: the pot goes to the cactus, which never asked for anything. You stopped watering me in October. Funeral Thursday, noon. Don't cry.
+Why changed next: neglect is now explicit and dated (absurd precision), but
+"Don't cry" is a generic ending with no turn — the last beat wastes the budget.
+
+## v8 — 139 chars (FINAL)
+My will: the pot goes to the cactus, which never asked for anything. No water since October. Funeral Thursday, noon. The fern gets nothing.
+Why final: neglect clipped to a deadpan clause ("No water since October"),
+funeral kept for doom + precision, and the ending is now the turn — a petty
+bequest-exclusion (wounded dignity). All five brief criteria hit in order.
